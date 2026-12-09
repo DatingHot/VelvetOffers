@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://datinghot.github.io/VelvetOffers/sitemap.xml
+Sitemap: https://velvetoffers.de/sitemap.xml
